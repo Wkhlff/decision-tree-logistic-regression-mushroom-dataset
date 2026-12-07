@@ -1,2 +1,0 @@
-uv pip install ipykernel pandas PySastrawi
-uv pip install scikit-learn
