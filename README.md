@@ -12,12 +12,13 @@ Sebelum memulai, pastikan Anda telah menginstal:
 **Buat dan aktifkan virtual environment menggunakan `uv`:**
 ```bash
    uv venv
+```
 
 Instal dependensi yang diperlukan:**
 ```bash
    uv pip install ipykernel pandas PySastrawi
    uv pip install scikit-learn
-   ```
+```
 
 ## Dataset
 https://www.kaggle.com/datasets/uciml/mushroom-classification
