@@ -14,7 +14,7 @@ Sebelum memulai, pastikan Anda telah menginstal:
    uv venv
 ```
 
-Instal dependensi yang diperlukan:**
+**Instal dependensi yang diperlukan:**
 ```bash
    uv pip install ipykernel pandas PySastrawi
    uv pip install scikit-learn
