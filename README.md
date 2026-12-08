@@ -1,6 +1,6 @@
-# Proyek Analisis Teks & Machine Learning (Bahasa Indonesia)
+# Perbandingan Algoritma Decision Tree dan Logistic Regression
 
-Repositori ini berisi proyek pemrosesan data dan pemodelan *machine learning* untuk teks berbahasa Indonesia menggunakan `pandas`, `PySastrawi`, dan `scikit-learn`.
+Repositori ini berisi proyek Perbandingan Algoritma Decision Tree dan Logistic Regression dalam *machine learning* untuk dataset [mushroom-classification](https://www.kaggle.com/datasets/uciml/mushroom-classification) menggunakan `pandas`, `PySastrawi`, dan `scikit-learn`.
 
 ## Prasyarat
 
